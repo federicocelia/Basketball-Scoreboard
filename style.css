@@ -1,0 +1,151 @@
+/* ----------------------------- */
+/* RESET                        */
+/* ----------------------------- */
+section,
+html,
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+  padding: 0;
+}
+
+/* ----------------------------- */
+/* FONT IMPORT                   */
+/* ----------------------------- */
+@font-face {
+  font-family: "Digital";
+  src: url("./digital.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* ----------------------------- */
+/* BODY & MAIN LAYOUT            */
+/* ----------------------------- */
+body {
+  margin: 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: center;
+
+  background-image: url(./background.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* ----------------------------- */
+/* SCOREBOARD                    */
+/* ----------------------------- */
+.scoreboard {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  row-gap: 20px;
+  column-gap: 100px;
+
+  background-color: rgb(0, 0, 0);
+  border: 3px solid rgb(252, 145, 7);
+  border-radius: 1rem;
+  padding: 1.5rem 3rem;
+}
+
+/* ----------------------------- */
+/* TEAM & BUTTONS                */
+/* ----------------------------- */
+.team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  row-gap: 10px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  column-gap: 9px;
+  border-color: antiquewhite;
+}
+
+/* ----------------------------- */
+/* TITLES                        */
+/* ----------------------------- */
+#main-title {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: clamp(2rem, 8vw, 5rem);
+  color: rgb(252, 145, 7);
+  text-shadow: 0 0 10px rgb(0, 0, 0);
+
+  margin-top: clamp(5%, 10vw, 10%);
+  margin-bottom: clamp(5%, 10vw, 10%);
+}
+
+#guest-label,
+#home-label {
+  font-size: clamp(2rem, 6vw, 3rem);
+}
+
+/* ----------------------------- */
+/* SCORE + BUTTON STYLING        */
+/* ----------------------------- */
+#guest-score,
+#home-score,
+button {
+  font-family:
+    "Digital", "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 2rem;
+  color: antiquewhite;
+  background-color: rgb(48, 29, 1);
+  border: 1px solid;
+  border-color: antiquewhite;
+}
+
+button {
+  border-radius: 5px;
+}
+
+#guest-score,
+#home-score {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 10px 10px;
+  background-color: rgb(48, 29, 1);
+  color: rgb(229, 53, 13);
+  border-color: rgb(229, 53, 13);
+}
+
+.highlight {
+  box-shadow: 0 0 0 6px rgb(219, 85, 55);
+}
+
+/* ----------------------------- */
+/* FOOTER                        */
+/* ----------------------------- */
+footer {
+  background-color: rgb(252, 145, 7);
+  margin-bottom: 0;
+}
+
+/* ----------------------------- */
+/* LABEL (CUSTOM TEXT STYLE)     */
+/* ----------------------------- */
+.label {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-weight: 900;
+  color: rgb(252, 145, 7);
+}

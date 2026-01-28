@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Federico Celia" />
+    <title>Basketball Scoreboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1 id="main-title">🏀 BASKETBALL SCOREBOARD</h1>
+
+      <section
+        class="scoreboard"
+        role="region"
+        aria-label="Basketball Scoreboard"
+      >
+        <section class="team home">
+          <h3 class="label" id="home-label">HOME</h3>
+          <p id="home-score" aria-labelledby="home-label">0</p>
+          <div class="buttons">
+            <button class="btn plus-1" onclick="add('home', 1)">+1</button>
+            <button class="btn plus-2" onclick="add('home', 2)">+2</button>
+            <button class="btn plus-3" onclick="add('home', 3)">+3</button>
+          </div>
+        </section>
+
+        <section class="team guest">
+          <h3 class="label" id="guest-label">GUEST</h3>
+          <p id="guest-score" aria-labelledby="guest-label">0</p>
+          <div class="buttons">
+            <button class="btn plus-1" onclick="add('guest', 1)">+1</button>
+            <button class="btn plus-2" onclick="add('guest', 2)">+2</button>
+            <button class="btn plus-3" onclick="add('guest', 3)">+3</button>
+          </div>
+        </section>
+      </section>
+
+      <button class="label" id="reset" onclick="reset()">RESET</button>
+    </main>
+
+    <footer>
+      <p>
+        Created by
+        <a href="https://www.linkedin.com/in/federico-celia-13b3851a8/"
+          >Federico Celia</a
+        >
+      </p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
